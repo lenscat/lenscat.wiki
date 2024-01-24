@@ -7,3 +7,4 @@
 - [ ] Automatic generation of the sky plot
 - [ ] Setup the website [lenscat.github.io](lenscat.github.io)
 - [ ] Add unit (deg^2 or something, check) to searched area reported
+- [ ] Sort by searched prob when displaying crossmatch result
