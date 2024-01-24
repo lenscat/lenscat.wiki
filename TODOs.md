@@ -4,3 +4,4 @@
 - [ ] Add guides for contributing (e.g., for adding a new lens to the catalog)
 - [ ] Implement some sort of automatic checks
 - [ ] Implement automatic version increment whenever there is a change to the catalog csv file
+- [ ] Setup the website [lenscat.github.io](lenscat.github.io)
