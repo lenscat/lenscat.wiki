@@ -6,5 +6,5 @@
 - [ ] Implement automatic version increment whenever there is a change to the catalog csv file
 - [ ] Automatic generation of the sky plot
 - [ ] Setup the website [lenscat.github.io](lenscat.github.io)
-- [ ] Add unit (deg^2 or something, check) to searched area reported
-- [ ] Sort by searched prob when displaying crossmatch result
+- [x] Add unit (deg^2 or something, check) to searched area reported
+- [x] Sort by searched prob when displaying crossmatch result
