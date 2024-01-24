@@ -1,1 +1,6 @@
-Check for duplicates in the catalog
+- [ ] Upload package to pypi
+- [ ] Set up automatic release/upload to pypi
+- [ ] Check for duplicates in the catalog
+- [ ] Add guides for contributing (e.g., for adding a new lens to the catalog)
+- [ ] Implement some sort of automatic checks
+- [ ] Implement automatic version increment whenever there is a change to the catalog csv file
