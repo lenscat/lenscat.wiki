@@ -8,4 +8,5 @@
 - [ ] Setup the website [lenscat.github.io](lenscat.github.io)
 - [x] Add unit (deg^2 or something, check) to searched area reported
 - [x] Sort by searched prob when displaying crossmatch result
+- [ ] Add proper docstrings
 - [ ] Implement `search()` or add example code snippets to search in the catalog
