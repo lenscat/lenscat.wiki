@@ -1,6 +1,6 @@
 - [ ] Upload package to pypi
 - [ ] Set up automatic release/upload to pypi
-- [ ] Check for duplicates in the catalog
+- [ ] Write a script to find potential duplicates in the catalog
 - [ ] Add guides for contributing (e.g., for adding a new lens to the catalog)
 - [ ] Implement some sort of automatic checks
 - [ ] Implement automatic version increment whenever there is a change to the catalog csv file
@@ -8,3 +8,4 @@
 - [ ] Setup the website [lenscat.github.io](lenscat.github.io)
 - [x] Add unit (deg^2 or something, check) to searched area reported
 - [x] Sort by searched prob when displaying crossmatch result
+- [ ] Implement `search()` or add example code snippets to search in the catalog
