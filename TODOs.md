@@ -1,5 +1,5 @@
-- [ ] Upload package to pypi
-- [ ] Set up automatic release/upload to pypi
+- [x] Upload package to pypi
+- [x] Set up automatic release/upload to pypi
 - [ ] Write a script to find potential duplicates in the catalog
 - [ ] Add guides for contributing (e.g., for adding a new lens to the catalog)
 - [ ] Implement some sort of automatic checks
