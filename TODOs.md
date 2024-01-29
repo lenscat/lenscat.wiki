@@ -10,3 +10,4 @@
 - [x] Sort by searched prob when displaying crossmatch result
 - [ ] Add proper docstrings
 - [x] Implement `search()` or add example code snippets to search in the catalog
+- [ ] **Add disclaimer**
