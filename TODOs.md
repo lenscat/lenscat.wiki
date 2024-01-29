@@ -1,7 +1,7 @@
 - [x] Upload package to pypi
 - [x] Set up automatic release/upload to pypi
 - [ ] Write a script to find potential duplicates in the catalog
-- [ ] Add guides for contributing (e.g., for adding a new lens to the catalog)
+- [x] Add guides for contributing (e.g., for adding a new lens to the catalog)
 - [ ] Implement some sort of automatic checks
 - [x] Implement automatic version increment whenever there is a change to the catalog csv file
 - [x] Automatic generation of the sky plot (notebook from Luka: https://colab.research.google.com/drive/13iR5vF3ZT2KPHd7vhz7h6V3xxz0MOKp2?usp=sharing)
@@ -9,4 +9,4 @@
 - [x] Add unit (deg^2 or something, check) to searched area reported
 - [x] Sort by searched prob when displaying crossmatch result
 - [ ] Add proper docstrings
-- [ ] Implement `search()` or add example code snippets to search in the catalog
+- [x] Implement `search()` or add example code snippets to search in the catalog
