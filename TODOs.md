@@ -1,8 +1,8 @@
 - [x] Upload package to pypi
 - [x] Set up automatic release/upload to pypi
-- [ ] Write a script to find potential duplicates in the catalog
+- [x] Write a script to find potential duplicates in the catalog
 - [x] Add guides for contributing (e.g., for adding a new lens to the catalog)
-- [ ] Implement some sort of automatic checks
+- [x] ~Implement some sort of automatic checks~
 - [x] Implement automatic version increment whenever there is a change to the catalog csv file
 - [x] Automatic generation of the sky plot (notebook from Luka: https://colab.research.google.com/drive/13iR5vF3ZT2KPHd7vhz7h6V3xxz0MOKp2?usp=sharing)
 - [ ] Setup the website [lenscat.github.io](lenscat.github.io)
