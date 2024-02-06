@@ -12,4 +12,5 @@
 - [ ] Add proper docstrings
 - [x] Implement `search()` or add example code snippets to search in the catalog
 - [ ] **Add disclaimer**
-- [ ] Fix scatter going over the boundary
+- [x] ~Fix scatter going over the boundary~
+- [ ] Check if `lenscat` contains every lens system in the MASTER database
