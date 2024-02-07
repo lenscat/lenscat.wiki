@@ -13,6 +13,6 @@
 - [x] Implement `search()` or add example code snippets to search in the catalog
 - [ ] **Add disclaimer**
 - [x] ~Fix scatter going over the boundary~
-- [ ] Check if `lenscat` contains every lens system in the MASTER database
-- [ ] Synchronize RA_deg slider and RA_hms slider under the hood
+- [x] Check if `lenscat` contains every lens system in the MASTER database (Answer: NO)
+- [x] Synchronize RA_deg slider and RA_hms slider under the hood
 - [ ] Visualize crossmatch result
