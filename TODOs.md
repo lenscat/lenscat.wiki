@@ -15,5 +15,5 @@
 - [x] ~Fix scatter going over the boundary~
 - [x] Check if `lenscat` contains every lens system in the MASTER database (Answer: NO)
 - [x] Synchronize RA_deg slider and RA_hms slider under the hood
-- [ ] Visualize crossmatch result
+- [x] Visualize crossmatch result
 - [x] Fix web app when 360 deg maps back to 00h00m00s
