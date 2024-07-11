@@ -11,4 +11,4 @@ The paper summarizing the catalog and its aplications can be found [here](https:
 
 # Reviews
 
- - [Code review for lenscat for O4a analysis]
+ - [Code review for lenscat for O4a analysis](https://github.com/lenscat/lenscat/wiki/Wiki--Code-review-for-lenscat-for-O4a-analysis)
