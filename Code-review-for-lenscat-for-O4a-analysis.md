@@ -14,12 +14,12 @@ Reviewee: Luka Vujeva, Rico Ka Lok Lo
   </tr>
   <tr>
     <td><code>lenscat.catalog</code></td>
-    <td>[here](https://github.com/lenscat/lenscat/wiki/Code-review-for-lenscat.catalog)</td>
+    <td><a href="https://github.com/lenscat/lenscat/wiki/Code-review-for-lenscat.catalog">here</a></td>
     <td> Review in progress </td>
   </tr>
   <tr>
     <td><code>lenscat.utils</code></td>
-    <td>[here](https://github.com/lenscat/lenscat/wiki/Code-review-for-lenscat.utils)</td>
+    <td><a href="https://github.com/lenscat/lenscat/wiki/Code-review-for-lenscat.utils">here</a></td>
     <td>Review in progress </td>
   </tr>
 
