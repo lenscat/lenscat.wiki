@@ -27,4 +27,6 @@ Reviewee: Luka Vujeva (@luka.vujeva), Rico Ka Lok Lo (@ricokaloklo)
 
 # Review Telecons
 
+Minutes and notes from the meeting can be found [here](https://github.com/lenscat/lenscat/wiki/Minutes)
+
 # Review statements
