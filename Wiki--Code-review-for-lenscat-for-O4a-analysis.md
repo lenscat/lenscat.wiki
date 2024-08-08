@@ -1,7 +1,7 @@
 # Reviewer information
 
 Reviewer: Marios Kalomenopoulus (@marios.kalomenopoulos) \
-Reviewee: Luka Vujeva (@luka.vujeva) 
+Reviewee: Luka Vujeva (@luka.vujeva), Rico Ka Lok Lo (@ricokaloklo)
 
 # Modules to be reviewed
 
