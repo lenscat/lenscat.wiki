@@ -1,7 +1,7 @@
 # Reviewer information
 
-Reviewer: Marios Kalomenopoulus (@marios.kalomenopoulos) \
-Reviewee: Luka Vujeva (@luka.vujeva), Rico Ka Lok Lo (@ricokaloklo)
+Reviewer: Marios Kalomenopoulus \
+Reviewee: Luka Vujeva, Rico Ka Lok Lo
 
 # Modules to be reviewed
 
@@ -14,12 +14,12 @@ Reviewee: Luka Vujeva (@luka.vujeva), Rico Ka Lok Lo (@ricokaloklo)
   </tr>
   <tr>
     <td><code>lenscat.catalog</code></td>
-    <td>[here]</td>
+    <td>[here](https://github.com/lenscat/lenscat/blob/main/lenscat/catalog.py)</td>
     <td> Review in progress </td>
   </tr>
   <tr>
     <td><code>lenscat.utils</code></td>
-    <td>[here]</td>
+    <td>[here](https://github.com/lenscat/lenscat/blob/main/lenscat/utils.py)</td>
     <td>Review in progress </td>
   </tr>
 
