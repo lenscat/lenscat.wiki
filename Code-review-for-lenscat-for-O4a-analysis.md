@@ -26,8 +26,7 @@ Reviewee: Luka Vujeva, Rico Ka Lok Lo
 </table>
 
 # Review Telecons
-
-Minutes and notes from the meeting can be found [here](https://github.com/lenscat/lenscat/wiki/Minutes)
+- [Aug 8, 2024](https://github.com/lenscat/lenscat/wiki/Minutes-for-review-call-on-Aug-8-2024)
 
 # Review statements
 To be written by Marios here.
