@@ -30,3 +30,4 @@ Reviewee: Luka Vujeva, Rico Ka Lok Lo
 Minutes and notes from the meeting can be found [here](https://github.com/lenscat/lenscat/wiki/Minutes)
 
 # Review statements
+To be written by Marios here.
