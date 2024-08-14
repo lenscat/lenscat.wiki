@@ -1,6 +1,6 @@
 On zoom [here](https://ucph-ku.zoom.us/j/62245994401?pwd=3i4NyiK3ypDolajsEnRRNLGDR4cH5W.1)
 
-Attendees: Marios Kalomenopoulus, Luka Vujeva, Rico Ka Lok Lo
+Attendees: Marios Kalomenopoulos, Luka Vujeva, Rico Ka Lok Lo
 
 ## Agenda
 - Introduce Marios with the code review procedures in LVK
