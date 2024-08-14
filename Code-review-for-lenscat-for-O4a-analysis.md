@@ -40,8 +40,8 @@ I played with the code, and my comments are the following:
 
 3) I checked the installation steps and the examples! The steps are easy to follow and all work with no problems. Only some small comments:
 
-* 3a) Some references have a [FIXME] remark. Not sure if this is something to look at.
+* 3a) Some references have a `[FIXME]` remark. Not sure if this is something to look at.
 * 3b) Should an error be thrown if unphysical values are set for RA, DEC and zlens? I tried for example negative redshifts, RAs and other extreme values of DEC. The code was (correctly) throwing an error if i_min>i_max, but apart from that, it wasn't complaining. Not sure if you want to include a quick exception, in case someone makes a typo there.
-* 3c) Similarly to 3b), the searched_prob_threshold is accepting values >1. Again, I don't think this is a fundamental problem, since it's just plotting the full sky with all the catalogue samples. Just mentioning in case you want to "throw an error" there. Also, for the example of `GW170814_skymap.fits.gz`, the plot zooms out to the full sky for p=0.85 (for example) and if using the default value of searched_prob_threshold it will again show the full sky with all the lenses in it (which I assume makes sense, since asking for 100% probability).
+* 3c) Similarly to 3b), the `searched_prob_threshold` is accepting values >1. Again, I don't think this is a fundamental problem, since it's just plotting the full sky with all the catalogue samples. Just mentioning in case you want to "throw an error" there. Also, for the example of `GW170814_skymap.fits.gz`, the plot zooms out to the full sky for `p=0.85` (for example) and if using the default value of `searched_prob_threshold` it will again show the full sky with all the lenses in it (which I assume makes sense, since asking for 100% probability).
 
 In summary, I think the code works great. There are no serious issues, and in practice my comments are just suggestions.
