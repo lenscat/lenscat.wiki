@@ -1,8 +1,9 @@
 On zoom [here](https://ucph-ku.zoom.us/j/69585946123?pwd=KwvFZOHtljaHMPOBeNnaPHJUxx3Uy7.1)
 
-Attendees: [insert names here]
+Attendees: Marios Kalomenopoulos, Luka Vujeva, Rico Ka Lok Lo
 
 ## Agenda
+- Go through Marios' comments
 
 ## Action Items
 
