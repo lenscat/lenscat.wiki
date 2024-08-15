@@ -9,4 +9,8 @@ Attendees: Marios Kalomenopoulos, Luka Vujeva, Rico Ka Lok Lo
 
 ## Minutes
 
-We reconvene on [insert date] at [insert time] Pacific Time/[insert converted time] Copenhagen Time.
+ - Reviewed the comments left by the reviewer after the previous review call, and how they were addressed by the reviewees
+ - The reviewer signed off on the code review
+
+
+As the code review was completed in the call on Aug 15 2024, there will not be a followup call.
